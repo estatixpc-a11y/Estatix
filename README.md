@@ -57,3 +57,9 @@ The print version is A4 with safe margins, intended for standard office printing
 ## Before publishing
 
 See `CONTENT-CHECKLIST.md`. This project has not been deployed and the domain has not been purchased or connected.
+
+## Live deploys (Dec 2026)
+The live site (Nov 2026, incl. the FSI calculator and Viman Nagar listings) is newer than this source. Built deploys are kept in `deploys/`:
+- `2026-11-09_estatix-website_live_original.zip` – live site as downloaded from Netlify (deploy 6af1cda3)
+- `2026-12-16_estatix-website-news.zip` – adds /news/ (weekly Pune news, loaded from Supabase `news_articles`) and a "News" menu link
+`public/news-index.html` is the source of /news/index.html. Netlify drag-and-drop replaces the whole site: always deploy a complete zip.
