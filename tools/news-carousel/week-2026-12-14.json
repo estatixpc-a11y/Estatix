@@ -3,29 +3,114 @@
  "cover_title": "5 Pune property updates you should know",
  "cover_sub": "Explained simply, for buyers, landowners and builders.",
  "stories": [
-  {"tag":"Property tax","title":"Merged villages may get 30% property tax relief",
-   "points":["PMC has proposed a 30% cut in property tax for the 32 villages merged into Pune city.","Late-payment penalty on old dues to be waived for 3 months.","Not final yet: Standing Committee and General Body must approve."],
-   "who":["Buyers","Owners"],
-   "todo":"Buying in a merged village? Ask the seller for the latest tax bill and any pending dues before you register."},
-  {"tag":"Infrastructure","title":"HCMTR route: property surveys questioned",
-   "points":["MLC Neelam Gorhe asked the state to publish the revised HCMTR route maps and approvals.","Residents in Navsahyadri and Erandwane say measurements were done on 9 Dec without notice."],
-   "who":["Buyers","Landowners"],
-   "todo":"Buying near Kothrud or Erandwane? Ask the society about any measurement notice and check the DP reservation first."},
-  {"tag":"Property tax","title":"50% tax concession for owners with disabilities",
-   "points":["PMC standing committee approved a 50% property tax concession for eligible owners with disabilities.","It will apply from the 2026-27 financial year."],
-   "who":["Owners"],
-   "todo":"Eligible? Keep your disability certificate ready to claim it with PMC."},
-  {"tag":"Metro","title":"Metro Line 3: not fully connected yet",
-   "points":["Hinjewadi to Shivajinagar line opened 4 Nov with 17 of 23 stations.","Remaining stations open in phases; the District Court interchange is due by Jan 2027."],
-   "who":["Buyers","Builders"],
-   "todo":"Judging a West Pune project on metro access? Check the walk to a station that is actually open today."},
-  {"tag":"MahaRERA","title":"Your maintenance money must be accounted for",
-   "points":["MahaRERA told a developer to share maintenance accounts with a Pune buyer and keep charges reasonable.","Defects proven in the flat must be fixed under Section 14(3) of RERA."],
-   "who":["Buyers","Builders"],
-   "todo":"Report defects in writing within 5 years of possession, with dated photos."}
+  {
+   "tag": "Property tax",
+   "title": "Merged villages may get 30% property tax relief",
+   "points": [
+    "PMC has proposed a 30% cut in property tax for the 32 villages merged into Pune city.",
+    "Late-payment penalty on old dues to be waived for 3 months.",
+    "Not final yet: Standing Committee and General Body must approve."
+   ],
+   "who": [
+    "Buyers",
+    "Owners"
+   ],
+   "todo": "Buying in a merged village? Ask the seller for the latest tax bill and any pending dues before you register."
+  },
+  {
+   "tag": "Infrastructure",
+   "title": "HCMTR route: property surveys questioned",
+   "points": [
+    "MLC Neelam Gorhe asked the state to publish the revised HCMTR route maps and approvals.",
+    "Residents in Navsahyadri and Erandwane say measurements were done on 9 Dec without notice."
+   ],
+   "who": [
+    "Buyers",
+    "Landowners"
+   ],
+   "todo": "Buying near Kothrud or Erandwane? Ask the society about any measurement notice and check the DP reservation first."
+  },
+  {
+   "tag": "Property tax",
+   "title": "50% tax concession for owners with disabilities",
+   "points": [
+    "PMC standing committee approved a 50% property tax concession for eligible owners with disabilities.",
+    "It will apply from the 2026-27 financial year."
+   ],
+   "who": [
+    "Owners"
+   ],
+   "todo": "Eligible? Keep your disability certificate ready to claim it with PMC."
+  },
+  {
+   "tag": "Metro",
+   "title": "Metro Line 3: not fully connected yet",
+   "points": [
+    "Hinjewadi to Shivajinagar line opened 4 Nov with 17 of 23 stations.",
+    "Remaining stations open in phases; the District Court interchange is due by Jan 2027."
+   ],
+   "who": [
+    "Buyers",
+    "Builders"
+   ],
+   "todo": "Judging a West Pune project on metro access? Check the walk to a station that is actually open today."
+  },
+  {
+   "tag": "MahaRERA",
+   "title": "Your maintenance money must be accounted for",
+   "points": [
+    "MahaRERA told a developer to share maintenance accounts with a Pune buyer and keep charges reasonable.",
+    "Defects proven in the flat must be fixed under Section 14(3) of RERA."
+   ],
+   "who": [
+    "Buyers",
+    "Builders"
+   ],
+   "todo": "Report defects in writing within 5 years of possession, with dated photos."
+  }
  ],
  "take_title": "Check the paperwork, not just the brochure.",
- "take_points": ["Latest property tax bill and pending dues","Development plan reservation on the land","Which metro station is actually open","Maintenance and defect clauses in your agreement"],
+ "take_points": [
+  "Latest property tax bill and pending dues",
+  "Development plan reservation on the land",
+  "Which metro station is actually open",
+  "Maintenance and defect clauses in your agreement"
+ ],
  "sources": "Punekar News, Pune Pulse, MahaRERA order (27 Nov 2026)",
- "url": "estatix.io/news"
+ "url": "estatix.io/news",
+ "tfr": {
+  "cover_label": "Pune this week",
+  "cover_title": "5 updates. What they mean for *you*.",
+  "cover_sub": "Property tax, HCMTR, Metro Line 3 and a MahaRERA order. Explained simply.",
+  "labels": [
+   "Tax relief",
+   "Check before you buy",
+   "Tax relief",
+   "The reality",
+   "Your rights"
+  ],
+  "titles": [
+   "Merged villages: *30%* tax cut?",
+   "HCMTR: surveys without *notice*?",
+   "*50%* tax relief for owners with disabilities",
+   "Metro Line 3: open, not *connected*",
+   "Maintenance money: ask for *accounts*"
+  ],
+  "reality": [
+   "Only a proposal. Standing Committee and General Body still have to approve it.",
+   "The revised route and approvals are not public yet. Status: being questioned in the Council.",
+   "Approved by the standing committee. Applies from the 2026-27 financial year.",
+   "6 of 23 stations still to open. District Court interchange due by Jan 2027.",
+   "The order did not name any defect as proven. Claims for rent loss and refund were rejected."
+  ],
+  "cues": [
+   "Next: a route that's raising questions →",
+   "Next: relief for some owners →",
+   "Next: the metro reality →",
+   "Next: your rights after possession →",
+   "Now the checklist →"
+  ],
+  "verdict": "Paper first. *Brochure* later.",
+  "cta": "Full article + sources: estatix.io/news"
+ }
 }
